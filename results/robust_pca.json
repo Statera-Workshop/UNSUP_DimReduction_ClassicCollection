@@ -1,0 +1,17 @@
+{
+ "name": "uc_dr_robust_pca",
+ "group": "UNSUP_C",
+ "stage": "S-fit",
+ "verdict": "pass",
+ "reason": "5-NN accuracy above random projection",
+ "metric": "5-NN accuracy (5-fold)",
+ "value": 0.5141,
+ "chance": 0.3082,
+ "first10_loss": 0.6702,
+ "last10_loss": 0.0,
+ "gpu_h": 0.002,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-21 13:36",
+ "notes": "Robust PCA by principal component pursuit (Candes et al. 2011), inexact ALM, then PCA 10 of the low-rank part; 2988 crops, embedding dim 10, reference = Gaussian random projection to dim 10; seed 777"
+}

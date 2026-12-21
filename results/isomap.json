@@ -1,0 +1,17 @@
+{
+ "name": "uc_dr_isomap",
+ "group": "UNSUP_C",
+ "stage": "S-fit",
+ "verdict": "pass",
+ "reason": "5-NN accuracy above random projection",
+ "metric": "5-NN accuracy (5-fold)",
+ "value": 0.5284,
+ "chance": 0.3082,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.001,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-21 13:36",
+ "notes": "Isomap (Tenenbaum et al. 2000), 15 neighbours; 2988 crops, embedding dim 10, reference = Gaussian random projection to dim 10; seed 777"
+}

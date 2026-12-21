@@ -1,0 +1,17 @@
+{
+ "name": "uc_dr_hessian_lle",
+ "group": "UNSUP_C",
+ "stage": "S-fit",
+ "verdict": "pass",
+ "reason": "5-NN accuracy above random projection",
+ "metric": "5-NN accuracy (5-fold)",
+ "value": 0.2523,
+ "chance": 0.1754,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.001,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-21 13:36",
+ "notes": "Hessian LLE (Donoho & Grimes 2003), 5 components, 25 neighbours, dense solver; 2988 crops, embedding dim 5, reference = Gaussian random projection to dim 5; seed 777"
+}
